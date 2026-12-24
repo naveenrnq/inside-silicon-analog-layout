@@ -1,0 +1,33 @@
+* NGSPICE file created from OTA5T.ext - technology: sky130A
+
+.subckt OTA5T INP INN OUT IBIAS VDD VSS
+X0 TAIL VSS TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.53 pd=4.53 as=4.98 ps=40.98 w=2 l=0.5
+X1 N1 INP TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X2 VDD VDD VDD VDD sky130_fd_pr__pfet_01v8 ad=0.53 pd=4.53 as=3.86 ps=31.86 w=2 l=0.5
+X3 N1 N1 VDD VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X4 VSS IBIAS TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=1
+X5 TAIL IBIAS VSS VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=1
+X6 OUT INN TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X7 OUT N1 VDD VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X8 VSS IBIAS TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=1
+X9 VSS VSS VSS VSS sky130_fd_pr__nfet_01v8 ad=0.53 pd=4.53 as=3.3 ps=27.3 w=2 l=1
+X10 TAIL VSS TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0 ps=0 w=2 l=0.5
+X11 N1 INP TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X12 TAIL INP N1 VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X13 N1 N1 VDD VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X14 VDD N1 N1 VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X15 VDD VDD VDD VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0 ps=0 w=2 l=0.5
+X16 IBIAS IBIAS VSS VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=1
+X17 TAIL INN OUT VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X18 VDD N1 OUT VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X19 VSS IBIAS IBIAS VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=1
+X20 TAIL INN OUT VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X21 VDD N1 OUT VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X22 TAIL IBIAS VSS VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=1
+X23 TAIL INP N1 VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X24 VDD N1 N1 VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X25 OUT INN TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X26 OUT N1 VDD VDD sky130_fd_pr__pfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X27 VSS VSS VSS VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0 ps=0 w=2 l=1
+.ends
+

@@ -1,0 +1,71 @@
+Netgen 1.5.295 compiled on Thu Dec 24 12:23:35 UTC 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file /home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3_lvs.spice
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Reading netlist file /home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3_lvs.cdl.spice
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+
+Reading setup file /home/user/pdk/sky/sky130A/libs.tech/netgen/sky130A_setup.tcl
+
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__nfet_01v8
+No property ad found for device sky130_fd_pr__nfet_01v8
+No property ps found for device sky130_fd_pr__nfet_01v8
+No property pd found for device sky130_fd_pr__nfet_01v8
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Comparison output logged to file /home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3_lvs.rpt
+Logging to file "/home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3_lvs.rpt" enabled
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'NMIRROR3'
+Circuit NMIRROR3 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'NMIRROR3'
+Circuit NMIRROR3 contains 5 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 4 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'NMIRROR3'
+Circuit NMIRROR3 contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'NMIRROR3'
+Circuit NMIRROR3 contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 4 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "/home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3_lvs.rpt" disabled
+LVS Done.

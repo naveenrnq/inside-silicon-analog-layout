@@ -1,0 +1,12 @@
+{
+  "gds": "/home/user/nv_alay/alayout/flows/out/01_single_nfet/NFET_W1_NF4.gds",
+  "drc": 0,
+  "drc_errors": [],
+  "lvs": true,
+  "lvs_summary": "Cell pin lists are equivalent.\nNumber of devices: 1                       |Number of devices: 1\nNumber of nets: 4                          |Number of nets: 4\nCell pin lists are equivalent.\nFinal result: Circuits match uniquely.",
+  "lvs_report": "/home/user/nv_alay/alayout/flows/out/01_single_nfet/NFET_W1_NF4_lvs.rpt",
+  "layout_spice": "/home/user/nv_alay/alayout/flows/out/01_single_nfet/NFET_W1_NF4_lvs.spice",
+  "signoff_seconds": 1.03,
+  "area_um2": 15.45,
+  "runtime_s": 3.8
+}

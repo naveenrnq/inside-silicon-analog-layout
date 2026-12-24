@@ -1,0 +1,4 @@
+* reference netlist for flow 01
+.subckt NFET_W1_NF4 D G S B
+XM1 D G S B sky130_fd_pr__nfet_01v8 W=4 L=0.15 nf=4
+.ends

@@ -1,0 +1,39 @@
+* OTA5T post, sky130 tt
+.lib /home/user/pdk/sky/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include /home/user/nv_alay/alayout/flows/out/05_pex_sim/OTA5T_pex.spice
+.temp 27
+VDD vdd 0 1.8
+IB  vdd ibias 10u
+* open loop: AC on INP, both inputs at 0.9 V common mode
+VIP inp 0 DC 0.9 AC 1
+VIN inn 0 DC 0.9
+XOL inp inn out ibias vdd 0 OTA5T
+CL out 0 200f
+* unity-gain buffer for the step test (separate copy)
+VDD2 vdd2 0 1.8
+IB2  vdd2 ibb 10u
+VSTEP inb 0 PULSE(0.7 1.1 10n 50p 50p 200n 400n)
+XBUF inb ob ob ibb vdd2 0 OTA5T
+CLB ob 0 200f
+.control
+op
+echo NV vout_dc $&v(out)
+echo NV vn1_dc $&v(xol.n1)
+echo NV idd $&i(vdd)
+ac dec 40 10 10G
+let gdb = db(v(out))
+let ph = 180/pi*cph(v(out))
+meas ac nv_a0 find gdb at=10
+meas ac nv_ugbw when gdb=0
+meas ac nv_ph find ph when gdb=0
+let a3 = nv_a0 - 3
+meas ac nv_f3db when gdb=a3
+echo NV a0_db $&nv_a0
+echo NV ugbw_hz $&nv_ugbw
+echo NV f3db_hz $&nv_f3db
+tran 20p 150n
+meas tran nv_tr trig v(ob) val=0.74 rise=1 targ v(ob) val=1.06 rise=1
+echo NV rise_10_90_s $&nv_tr
+wrdata /home/user/nv_alay/alayout/flows/out/05_pex_sim/post_ac.txt
+.endc
+.end

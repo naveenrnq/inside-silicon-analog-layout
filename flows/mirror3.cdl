@@ -1,0 +1,8 @@
+* 3-output NMOS current mirror (1 : 1 : 2), sky130 1.8 V devices
+* W is the total width, nf the number of fingers (W per finger = W/nf)
+.subckt NMIRROR3 IREF OUT1 OUT2 VSS
+XM1 IREF IREF VSS VSS sky130_fd_pr__nfet_01v8 W=4 L=0.5 nf=2
+XM2 OUT1 IREF VSS VSS sky130_fd_pr__nfet_01v8 W=4 L=0.5 nf=2
+XM3 OUT2 IREF VSS VSS sky130_fd_pr__nfet_01v8
++ W=8 L=0.5 nf=4   $ twice the current of M1
+.ends

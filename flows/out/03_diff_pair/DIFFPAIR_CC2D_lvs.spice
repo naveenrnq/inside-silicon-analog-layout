@@ -1,0 +1,17 @@
+* NGSPICE file created from DIFFPAIR_CC2D.ext - technology: sky130A
+
+.subckt DIFFPAIR_CC2D INP INN DA DB TAIL VSS
+X0 TAIL INP DA VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X1 DA VSS DA VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=2.74 ps=22.74 w=2 l=0.5
+X2 DB INN TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X3 DB VSS DB VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=2.74 ps=22.74 w=2 l=0.5
+X4 DA INP TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X5 TAIL INP DA VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X6 DA INP TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X7 TAIL INN DB VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X8 TAIL INN DB VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+X9 DB VSS DB VSS sky130_fd_pr__nfet_01v8 ad=0.53 pd=4.53 as=0 ps=0 w=2 l=0.5
+X10 DA VSS DA VSS sky130_fd_pr__nfet_01v8 ad=0.53 pd=4.53 as=0 ps=0 w=2 l=0.5
+X11 DB INN TAIL VSS sky130_fd_pr__nfet_01v8 ad=0.28 pd=2.28 as=0.28 ps=2.28 w=2 l=0.5
+.ends
+

@@ -1,0 +1,5 @@
+* NMOS differential pair, two matched devices sharing the tail node
+.subckt DIFFPAIR DA DB INP INN TAIL VSS
+XM1 DA INP TAIL VSS sky130_fd_pr__nfet_01v8 W=8 L=0.5 nf=4
+XM2 DB INN TAIL VSS sky130_fd_pr__nfet_01v8 W=8 L=0.5 nf=4
+.ends

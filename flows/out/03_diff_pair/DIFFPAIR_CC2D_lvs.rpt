@@ -1,0 +1,44 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Class DIFFPAIR_CC2D (0):  Merged 8 parallel devices.
+Class DIFFPAIR_CC2D (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: DIFFPAIR_CC2D                   |Circuit 2: DIFFPAIR_CC2D                   
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (12->4)            |sky130_fd_pr__nfet_01v8 (6->4)             
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: DIFFPAIR_CC2D                   |Circuit 2: DIFFPAIR_CC2D                   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+DB                                         |DB                                         
+DA                                         |DA                                         
+INN                                        |INN                                        
+INP                                        |INP                                        
+TAIL                                       |TAIL                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes DIFFPAIR_CC2D and DIFFPAIR_CC2D are equivalent.
+
+Final result: Circuits match uniquely.
+.

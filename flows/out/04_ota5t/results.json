@@ -1,0 +1,36 @@
+{
+  "gds": "/home/user/nv_alay/alayout/flows/out/04_ota5t/OTA5T.gds",
+  "drc": 0,
+  "drc_errors": [],
+  "lvs": true,
+  "lvs_summary": "Cell pin lists are equivalent.\nCell pin lists are equivalent.\nNumber of devices: 9                       |Number of devices: 9\nNumber of nets: 8                          |Number of nets: 8\nCell pin lists are equivalent.\nFinal result: Circuits match uniquely.",
+  "lvs_report": "/home/user/nv_alay/alayout/flows/out/04_ota5t/OTA5T_lvs.rpt",
+  "layout_spice": "/home/user/nv_alay/alayout/flows/out/04_ota5t/OTA5T_lvs.spice",
+  "signoff_seconds": 1.07,
+  "floorplan": [
+    "NBIAS",
+    "NDP",
+    "PMIR"
+  ],
+  "hpwl_initial": 42.2,
+  "hpwl_annealed": 26.9,
+  "routed": [
+    "IBIAS",
+    "INN",
+    "INP",
+    "N1",
+    "OUT",
+    "TAIL",
+    "VDD",
+    "VSS"
+  ],
+  "failed": [],
+  "wirelength_um": 85.32,
+  "vias": 19,
+  "size_um": [
+    15.44,
+    21.01
+  ],
+  "area_um2": 324.4,
+  "runtime_s": 9.7
+}

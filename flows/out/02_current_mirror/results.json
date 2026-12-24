@@ -1,0 +1,32 @@
+{
+  "gds": "/home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3.gds",
+  "drc": 0,
+  "drc_errors": [],
+  "lvs": true,
+  "lvs_summary": "Cell pin lists are equivalent.\nNumber of devices: 4                       |Number of devices: 4\nNumber of nets: 4                          |Number of nets: 4\nCell pin lists are equivalent.\nFinal result: Circuits match uniquely.",
+  "lvs_report": "/home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3_lvs.rpt",
+  "layout_spice": "/home/user/nv_alay/alayout/flows/out/02_current_mirror/NMIRROR3_lvs.spice",
+  "signoff_seconds": 0.82,
+  "pattern": [
+    "DUMMY",
+    "XM3",
+    "XM3",
+    "XM1",
+    "XM1",
+    "XM2",
+    "XM2",
+    "XM3",
+    "XM3",
+    "DUMMY"
+  ],
+  "routed": [
+    "IREF",
+    "OUT1",
+    "OUT2",
+    "VSS"
+  ],
+  "failed": [],
+  "wirelength_um": 20.52,
+  "vias": 8,
+  "runtime_s": 1.2
+}

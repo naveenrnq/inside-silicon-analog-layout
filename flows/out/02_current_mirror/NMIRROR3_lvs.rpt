@@ -1,0 +1,41 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Class NMIRROR3 (0):  Merged 6 parallel devices.
+Class NMIRROR3 (1):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: NMIRROR3                        |Circuit 2: NMIRROR3                        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (10->4)            |sky130_fd_pr__nfet_01v8 (5->4)             
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: NMIRROR3                        |Circuit 2: NMIRROR3                        
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+IREF                                       |IREF                                       
+OUT1                                       |OUT1                                       
+OUT2                                       |OUT2                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes NMIRROR3 and NMIRROR3 are equivalent.
+
+Final result: Circuits match uniquely.
+.

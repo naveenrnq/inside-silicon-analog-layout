@@ -1,0 +1,14 @@
+* Five-transistor OTA with an NMOS bias mirror, SKY130 1.8 V devices
+* Pins: INP INN (inputs), OUT, IBIAS (bias current in, diode node), VDD, VSS
+* W = total width in um, nf = fingers (W per finger = W / nf)
+.subckt OTA5T INP INN OUT IBIAS VDD VSS
+* input differential pair
+XM1 N1   INP   TAIL VSS sky130_fd_pr__nfet_01v8 W=8 L=0.5 nf=4
+XM2 OUT  INN   TAIL VSS sky130_fd_pr__nfet_01v8 W=8 L=0.5 nf=4
+* PMOS current mirror load (M3 is diode connected)
+XM3 N1   N1    VDD  VDD sky130_fd_pr__pfet_01v8 W=8 L=0.5 nf=4
+XM4 OUT  N1    VDD  VDD sky130_fd_pr__pfet_01v8 W=8 L=0.5 nf=4
+* tail current source and its bias diode (2 : 1)
+XM5 TAIL IBIAS VSS  VSS sky130_fd_pr__nfet_01v8 W=8 L=1 nf=4
+XM6 IBIAS IBIAS VSS VSS sky130_fd_pr__nfet_01v8 W=4 L=1 nf=2
+.ends

@@ -1,0 +1,8 @@
+.subckt DIFFPAIR_CC2D DA DB INP INN TAIL VSS
+XM1 DA INP TAIL VSS sky130_fd_pr__nfet_01v8 W=8 L=0.5 nf=4
+XM2 DB INN TAIL VSS sky130_fd_pr__nfet_01v8 W=8 L=0.5 nf=4
+XDUM1 DA VSS DA VSS sky130_fd_pr__nfet_01v8 W=2 L=0.5
+XDUM2 DA VSS DA VSS sky130_fd_pr__nfet_01v8 W=2 L=0.5
+XDUM3 DB VSS DB VSS sky130_fd_pr__nfet_01v8 W=2 L=0.5
+XDUM4 DB VSS DB VSS sky130_fd_pr__nfet_01v8 W=2 L=0.5
+.ends

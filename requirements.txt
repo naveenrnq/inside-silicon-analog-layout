@@ -1,0 +1,5 @@
+gdstk>=0.9
+numpy
+matplotlib
+pytest
+klayout   # optional: only to view the GDS files

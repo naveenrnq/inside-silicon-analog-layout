@@ -1,0 +1,5 @@
+alayout
+Copyright 2026 Inside Silicon (Naveen Pathak)
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+Uses the open SkyWater SKY130 PDK (Apache 2.0) through open_pdks.

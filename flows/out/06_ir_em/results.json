@@ -1,0 +1,78 @@
+{
+  "sheet_ohm_sq": {
+    "li1": 12.8,
+    "met1": 0.125,
+    "met2": 0.125,
+    "met3": 0.047
+  },
+  "contact_ohm": {
+    "mcon": 9.3,
+    "via": 4.5,
+    "via2": 3.41
+  },
+  "j_max_assumed": {
+    "li1": 0.2,
+    "met1": 1.0,
+    "met2": 1.0,
+    "met3": 2.0
+  },
+  "ota_idd_ma": 0.0280544,
+  "ota_drop_uv": 269.754,
+  "table": [
+    {
+      "i_ma": 1.0,
+      "layer": "met1",
+      "w_ir": 1.25,
+      "w_em": 1.0,
+      "w": 1.25,
+      "drop_mv": 10.0,
+      "vias": 5
+    },
+    {
+      "i_ma": 1.0,
+      "layer": "met2",
+      "w_ir": 1.25,
+      "w_em": 1.0,
+      "w": 1.25,
+      "drop_mv": 10.0,
+      "vias": 5
+    },
+    {
+      "i_ma": 1.0,
+      "layer": "met3",
+      "w_ir": 0.47,
+      "w_em": 0.5,
+      "w": 0.5,
+      "drop_mv": 9.4,
+      "vias": 4
+    },
+    {
+      "i_ma": 10.0,
+      "layer": "met1",
+      "w_ir": 12.5,
+      "w_em": 10.0,
+      "w": 12.5,
+      "drop_mv": 10.0,
+      "vias": 50
+    },
+    {
+      "i_ma": 10.0,
+      "layer": "met2",
+      "w_ir": 12.5,
+      "w_em": 10.0,
+      "w": 12.5,
+      "drop_mv": 10.0,
+      "vias": 50
+    },
+    {
+      "i_ma": 10.0,
+      "layer": "met3",
+      "w_ir": 4.7,
+      "w_em": 5.0,
+      "w": 5.0,
+      "drop_mv": 9.4,
+      "vias": 34
+    }
+  ],
+  "runtime_s": 0.3
+}

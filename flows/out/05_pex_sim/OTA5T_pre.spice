@@ -1,0 +1,8 @@
+.subckt OTA5T INP INN OUT IBIAS VDD VSS
+XM1 N1 INP TAIL VSS sky130_fd_pr__nfet_01v8 W=2 L=0.5 m=4
+XM2 OUT INN TAIL VSS sky130_fd_pr__nfet_01v8 W=2 L=0.5 m=4
+XM3 N1 N1 VDD VDD sky130_fd_pr__pfet_01v8 W=2 L=0.5 m=4
+XM4 OUT N1 VDD VDD sky130_fd_pr__pfet_01v8 W=2 L=0.5 m=4
+XM5 TAIL IBIAS VSS VSS sky130_fd_pr__nfet_01v8 W=2 L=1 m=4
+XM6 IBIAS IBIAS VSS VSS sky130_fd_pr__nfet_01v8 W=2 L=1 m=2
+.ends

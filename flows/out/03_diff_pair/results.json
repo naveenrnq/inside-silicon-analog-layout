@@ -1,0 +1,45 @@
+{
+  "results": {
+    "cc1d": {
+      "drc": 0,
+      "lvs": true,
+      "pattern": [
+        "DUMMY",
+        "XM1",
+        "XM1",
+        "XM2",
+        "XM2",
+        "XM2",
+        "XM2",
+        "XM1",
+        "XM1",
+        "DUMMY"
+      ],
+      "failed": [],
+      "wirelength_um": 23.76
+    },
+    "cc2d": {
+      "drc": 0,
+      "lvs": true,
+      "pattern": [
+        [
+          "XM1",
+          "XM2",
+          "XM2",
+          "XM1"
+        ],
+        [
+          "XM2",
+          "XM1",
+          "XM1",
+          "XM2"
+        ]
+      ],
+      "failed": [],
+      "wirelength_um": 100.44
+    }
+  },
+  "drc": 0,
+  "lvs": true,
+  "runtime_s": 2.7
+}

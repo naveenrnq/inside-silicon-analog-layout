@@ -1,0 +1,9 @@
+* NGSPICE file created from NFET_W1_NF4.ext - technology: sky130A
+
+.subckt NFET_W1_NF4 G S D B
+X0 S G D B sky130_fd_pr__nfet_01v8 ad=0.265 pd=2.53 as=0.14 ps=1.28 w=1 l=0.15
+X1 D G S B sky130_fd_pr__nfet_01v8 ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X2 S G D B sky130_fd_pr__nfet_01v8 ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X3 D G S B sky130_fd_pr__nfet_01v8 ad=0.14 pd=1.28 as=0.265 ps=2.53 w=1 l=0.15
+.ends
+
